@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "furnarms:chair"
+    },
+    "facing=east": {
+      "model": "furnarms:chair",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "furnarms:chair",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "furnarms:chair",
+      "y": 270
+    }
+  }
+}

@@ -1,0 +1,12 @@
+itemGroup.furnarms=Мебель и оружие
+tile.furnarms.table.name=Стол
+tile.furnarms.chair.name=Стул
+tile.furnarms.lamp.name=Лампа
+item.furnarms.steel_sword.name=Стальной меч
+item.furnarms.battle_axe.name=Боевой топор
+item.furnarms.m4a1.name=Штурмовая винтовка M4A1
+item.furnarms.kar98k.name=Снайперская винтовка Kar98k
+item.furnarms.deagle.name=Desert Eagle
+item.furnarms.ammo_556.name=Патроны 5.56
+item.furnarms.ammo_792.name=Патроны 7.92
+item.furnarms.ammo_50ae.name=Патроны .50 AE

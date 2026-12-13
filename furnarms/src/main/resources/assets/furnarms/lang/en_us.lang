@@ -1,0 +1,12 @@
+itemGroup.furnarms=Furniture & Arms
+tile.furnarms.table.name=Table
+tile.furnarms.chair.name=Chair
+tile.furnarms.lamp.name=Lamp
+item.furnarms.steel_sword.name=Steel Sword
+item.furnarms.battle_axe.name=Battle Axe
+item.furnarms.m4a1.name=M4A1 Assault Rifle
+item.furnarms.kar98k.name=Kar98k Sniper Rifle
+item.furnarms.deagle.name=Desert Eagle
+item.furnarms.ammo_556.name=5.56mm Rounds
+item.furnarms.ammo_792.name=7.92mm Rounds
+item.furnarms.ammo_50ae.name=.50 AE Rounds
